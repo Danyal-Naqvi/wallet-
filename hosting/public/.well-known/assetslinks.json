@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.wallet",
+      "sha256_cert_fingerprints": ["D7:8F:39:09:5B:02:6F:2D:F0:D1:D6:B4:FB:50:55:40:F5:11:4E:3B:E1:28:82:83:3C:3C:39:16:E8:94:A6:D5"]
+    }
+  }
+]

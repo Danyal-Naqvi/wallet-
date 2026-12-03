@@ -1,0 +1,44 @@
+name: wallet
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+environment:
+  sdk: ^3.5.3
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path_provider: ^2.1.1
+  intl: ^0.18.1
+  path: ^1.8.3
+  csv: ^5.1.1
+  share_plus: ^7.2.1
+  provider: ^6.1.1
+  dynamic_color: ^1.6.8
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  flutter_dotenv: ^5.2.1
+  google_sign_in: ^7.2.0
+  googleapis: ^19.0.0
+  googleapis_auth: ^2.3.7
+  extension_google_sign_in_as_googleapis_auth: ^3.0.0
+  shared_preferences: ^2.5.6
+  uuid: ^4.6.0
+  crypto: ^3.0.8
+  app_links: ^7.2.2
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.2
+  sqflite_common_ffi: ^2.4.7
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon.png"  # Path to your icon image
+  adaptive_icon_background: "#fcf9e8"    # Set the background color here
+  adaptive_icon_foreground: "assets/app_icon.png"  # Path to your icon image for foreground
+  flutter_lints: ^4.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
